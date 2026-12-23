@@ -1,6 +1,6 @@
 # Trend-Tilt Basket Bot
 
-A deterministic paper-trading bot for hourly Solana bars.
+A deterministic paper-trading bot for hourly Solana bars, long-only and offline.
 
 [![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
 [![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/ssjeje998-afk/sol-1h-bar-paper-dec23/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d/leaderboard)
