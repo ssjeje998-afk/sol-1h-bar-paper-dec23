@@ -2,9 +2,9 @@
 
 A deterministic paper-trading bot for hourly Solana bars.
 
-![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)
-![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/ssjeje998-afk/sol-1h-bar-paper-dec23/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/ssjeje998-afk/sol-1h-bar-paper-dec23/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/ssjeje998-afk/sol-1h-bar-paper-dec23/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/ssjeje998-afk/sol-1h-bar-paper-dec23/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
 
 Entry for the make.fun bounty [Solana 1H Bar Paper Sprint (Dec 21)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d):
 a deterministic paper-trading bot on the `solana-bars-1h` template (hourly
