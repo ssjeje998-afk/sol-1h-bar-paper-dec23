@@ -12,7 +12,8 @@ only; no real funds are traded.
 
 ## Strategy
 
-Starts equal-weight across the 7-symbol universe, then every 12 hourly bars re-tilts toward symbols whose fast EMA (8) is above their slow EMA (32) with positive 12h momentum (24% target), mixed signals get 10%, downtrends 0%. A basket-regime scale (100% / 60% / 25%) cuts total exposure when the universe's trailing 24h return turns negative. Rebalancing uses an 8%-of-equity band to keep fee churn (10bps fee + 5bps slippage per side) low.
+Starts equal-weight across the 7-symbol universe, then every 12 hourly bars re-tilts toward symbols whose fast EMA (8) is above their slow EMA (32) with positive 12h momentum (24% target), mixed signals get 10%,
+downtrends 0%. A basket-regime scale (100% / 60% / 25%) cuts total exposure when the universe's trailing 24h return turns negative. Rebalancing uses an 8%-of-equity band to keep fee churn (10bps fee + 5bps slippage per side) low.
 
 A small probe-trade guardrail guarantees the template's minimum of 8 trades
 even if the strategy itself stays quiet. The bot is fully deterministic: no
